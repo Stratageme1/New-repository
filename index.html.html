@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ELEGANCE D'ORIENT PARIS</title>
+<meta name="claude:search" content="Site vitrine d’une marque de vêtements d’inspiration orientale, ELEGANCE D'ORIENT PARIS. On y découvre les collections, l’histoire de la maison et un formulaire de contact de démonstration. Style élégant, bleu profond, sable et or, avec des arches.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5f2;--fg:#1c2250;--deep:#1c2250;--gold:#a8823c;--card:#ebe5dc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11142e;--fg:#f1ece3;--card:#1b1f42;--gold:#cfab66}}
+:root[data-theme="dark"]{--bg:#11142e;--fg:#f1ece3;--card:#1b1f42;--gold:#cfab66}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--fg);font:300 17px/1.7 Jost,sans-serif}
+h1,h2,h3,.logo{font-family:Marcellus,serif;font-weight:400;line-height:1.15}
+a{color:inherit;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:20px 6vw;border-bottom:1px solid var(--gold)}
+nav div{display:flex;gap:24px}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:6vw;padding:8vh 6vw}
+.hero>div{flex:1 1 320px}
+h1{font-size:clamp(2.6rem,7vw,5.5rem);margin-bottom:20px}
+.arch{border-radius:999px 999px 0 0;aspect-ratio:3/4;outline:1px solid var(--gold);outline-offset:10px}
+.hero .arch{flex:0 1 380px;width:100%;margin:auto;background:radial-gradient(circle at 50% 35%,#3a478f,#1c2250 70%);display:grid;place-items:center;color:#e3c583;font-size:7rem}
+.btn{display:inline-block;margin-top:28px;padding:13px 30px;background:var(--deep);color:#f7f5f2;border:1px solid var(--gold);font:400 1rem Jost,sans-serif;cursor:pointer}
+section{padding:80px 6vw}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);text-align:center;margin-bottom:48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:40px;text-align:center}
+.grid .arch{margin-bottom:24px}
+h3{font-size:1.4rem}
+.story{background:#1c2250;color:#f1ece3;text-align:center}
+.story p{max-width:62ch;margin:auto}
+form{max-width:520px;margin:auto;display:grid;gap:14px}
+input,textarea{width:100%;padding:13px;background:var(--card);color:var(--fg);border:1px solid var(--gold);font:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+dialog{margin:auto;width:min(420px,92vw);max-height:90vh;padding:28px;background:var(--bg);color:var(--fg);border:1px solid var(--gold)}
+dialog::backdrop{background:#0b0d22cc}
+dialog form{margin-top:16px}
+select{width:100%;padding:12px;background:var(--card);color:var(--fg);border:1px solid var(--gold);font:inherit}
+footer{text-align:center;padding:32px;border-top:1px solid var(--gold)}
+.bar{background:#1c2250;color:#f1ece3;text-align:center;padding:8px 16px;font-size:.9rem}
+.cart{background:none;border:1px solid var(--gold);color:inherit;font:inherit;padding:0 14px;cursor:pointer}
+.grid select{max-width:140px;display:block;margin:8px auto 0}
+.line{display:flex;justify-content:space-between;gap:12px;margin:10px 0}
+.line button{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;text-decoration:underline}
+</style>
+</head>
+<body>
+<p class="bar">Boutique de démonstration : aucun paiement réel</p>
+<nav><a class="logo" href="#accueil">ELEGANCE D'ORIENT PARIS</a><div><a href="#collections">Collections</a><a href="#maison">La maison</a><a href="#contact">Contact</a><button class="cart" onclick="openCart()">Panier (<span id="nb">0</span>)</button></div></nav>
+<header class="hero" id="accueil">
+<div><h1>L’Orient, coupé à Paris</h1><p>Des caftans, abayas et ensembles aux lignes fluides, pensés pour les grandes occasions comme pour tous les jours.</p><a class="btn" href="#collections">Voir les collections</a></div>
+<div class="arch" aria-hidden="true">۞</div>
+</header>
+<section id="collections"><h2>Nos collections</h2>
+<div class="grid">
+<article><div class="arch" style="background:#e8dfd0;display:grid;place-items:center"><svg viewBox="0 0 200 260" width="85%" role="img" aria-label="Dessin d’un caftan" stroke="#a8823c" stroke-width="2"><path fill="#1f6b5c" d="M80 35h40l40 18 25 105-35 9-15-62 20 140H45L65 105l-15 62-35-9L40 53z"/><path fill="none" stroke="#cfab66" stroke-width="5" d="M86 36l14 30 14-30M100 66v179"/><path fill="#cfab66" d="M66 112h68v13H66z"/></svg></div><h3>Caftans</h3><p>Broderies et drapés de cérémonie.<br>189 €</p><p data-stock="Caftan"></p><select id="t-Caftan" aria-label="Taille"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select><button class="btn" data-n="Caftan" onclick="buy('Caftan',189)">Ajouter au panier</button></article>
+<article><div class="arch" style="background:#e8dfd0;display:grid;place-items:center"><svg viewBox="0 0 200 260" width="85%" role="img" aria-label="Dessin d’une abaya simple" stroke="#a8823c" stroke-width="2"><path fill="#7c2741" d="M82 36h36l32 14 34 108-30 10-22-66 18 146H50l18-146-22 66-30-10L50 50z"/><path fill="none" d="M82 36q18 24 36 0"/></svg></div><h3>Abayas</h3><p>Coupes sobres et tombé léger.<br>99 €</p><p data-stock="Abaya"></p><select id="t-Abaya" aria-label="Taille"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select><button class="btn" data-n="Abaya" onclick="buy('Abaya',99)">Ajouter au panier</button></article>
+<article><div class="arch" style="background:#e8dfd0;display:grid;place-items:center"><svg viewBox="0 0 200 260" width="85%" role="img" aria-label="Dessin d’un ensemble tunique et pantalon" stroke="#a8823c" stroke-width="2"><path fill="#86662f" d="M70 165h60l8 82h-30l-8-60-8 60H62z"/><path fill="#c9a66b" d="M80 30h40l36 16 22 90-30 8-14-54 8 95H58l8-95-14 54-30-8 22-90z"/><path fill="none" stroke="#7a5a25" stroke-width="4" d="M86 31l14 24 14-24M100 55v55"/></svg></div><h3>Ensembles</h3><p>Tuniques et pantalons assortis.<br>129 €</p><p data-stock="Ensemble"></p><select id="t-Ensemble" aria-label="Taille"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select><button class="btn" data-n="Ensemble" onclick="buy('Ensemble',129)">Ajouter au panier</button></article>
+</div><p style="text-align:center"><button class="btn" onclick="resetStock()">Réinitialiser le stock de test</button></p></section>
+<section class="story" id="maison"><h2>La maison</h2><p>ELEGANCE D'ORIENT PARIS réunit la richesse des savoir-faire orientaux et la rigueur de l’allure parisienne. Chaque pièce cherche l’équilibre entre tradition, confort et modernité.</p></section>
+<section id="contact"><h2>Nous écrire</h2>
+<form onsubmit="event.preventDefault();document.getElementById('msg').textContent='Démonstration : votre message n’a pas été envoyé.'">
+<input required placeholder="Votre nom" aria-label="Votre nom">
+<input required type="email" placeholder="Votre e-mail" aria-label="Votre e-mail">
+<textarea required rows="4" placeholder="Votre message" aria-label="Votre message"></textarea>
+<button class="btn">Envoyer</button><p id="msg" role="status"></p>
+</form></section>
+<footer>© 2026 ELEGANCE D'ORIENT PARIS</footer>
+<dialog id="pay" aria-labelledby="titre">
+<h3 id="titre">Votre panier</h3>
+<div id="lines"></div>
+<p><strong id="total"></strong></p>
+<form id="order">
+<p>Mode test : ne saisissez pas votre vraie carte.</p>
+<label>Carte fictive<input value="4242 4242 4242 4242" readonly></label>
+<button class="btn">Simuler le paiement</button>
+</form>
+<p id="done" role="status"></p>
+<button class="btn" onclick="document.getElementById('pay').close()">Continuer mes achats</button>
+</dialog>
+<script>
+// Collez ici vos liens de paiement (Stripe, par exemple)
+const LIENS={Caftan:'',Abaya:'',Ensemble:''};
+const PRIX={Caftan:189,Abaya:99,Ensemble:129};
+const DEPART={Caftan:5,Abaya:5,Ensemble:5};
+const $=id=>document.getElementById(id);
+let stock={...DEPART},panier=[];
+try{Object.assign(stock,JSON.parse(localStorage.getItem('stock')))}catch(e){}
+const reserve=n=>panier.filter(a=>a.n===n).length;
+function show(){
+ for(const n in DEPART){
+  const libre=stock[n]-reserve(n);
+  document.querySelector('[data-stock="'+n+'"]').textContent=stock[n]?'En stock : '+stock[n]:'Rupture de stock';
+  const b=document.querySelector('[data-n="'+n+'"]');b.disabled=libre<1;b.style.opacity=libre<1?.4:1;
+ }
+ $('nb').textContent=panier.length;
+ $('lines').textContent=panier.length?'':'Votre panier est vide.';
+ panier.forEach((a,i)=>{
+  const d=document.createElement('div');d.className='line';
+  d.innerHTML='<span>'+a.n+' ('+a.t+') : '+PRIX[a.n]+' €</span><button type="button">Retirer</button>';
+  d.lastChild.onclick=()=>{panier.splice(i,1);show()};
+  $('lines').append(d);
+ });
+ $('total').textContent='Total : '+panier.reduce((s,a)=>s+PRIX[a.n],0)+' €';
+ $('order').hidden=!panier.length;
+ try{localStorage.setItem('stock',JSON.stringify(stock))}catch(e){}
+}
+function openCart(){$('done').textContent='';show();$('pay').showModal()}
+function buy(n){
+ if(LIENS[n]){window.open(LIENS[n],'_blank','noopener');return}
+ if(stock[n]>reserve(n)){panier.push({n:n,t:$('t-'+n).value});openCart()}
+}
+function resetStock(){stock={...DEPART};panier=[];show()}
+$('order').onsubmit=e=>{e.preventDefault();panier.forEach(a=>stock[a.n]--);panier=[];show();$('done').textContent='Paiement de test réussi. Aucune somme n’a été débitée.'};
+show();
+</script>
+</body>
+</html>
